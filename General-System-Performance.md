@@ -1,3 +1,12 @@
+Open Source Tools
+https://github.com/asonje/PAT
+
+https://github.com/intel/PerfSpect 
+
+https://github.com/chewiebug/GCViewer
+
+
+
 https://perfmon-events.intel.com/icelake_server.html
 
 Intel SKU emulator
