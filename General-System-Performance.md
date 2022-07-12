@@ -31,13 +31,17 @@ RUNNING AVERAGE POWER LIMIT – RAPL
 * https://01.org/blogs/2014/running-average-power-limit-%E2%80%93-rapl
 * https://manpages.ubuntu.com/manpages/bionic/man1/rapl-set.1.html
 
-Performance Monitoring and Profiling
+Linux Performance Monitoring and Profiling
 * Oprofile:  https://oprofile.sourceforge.io/performance/
 * Perf Hardware Events:  https://perf.wiki.kernel.org/index.php/Tutorial#Hardware_events_2
 * https://elixir.bootlin.com/linux/v5.5-rc1/source/tools/perf/pmu-events
 * nmon:  http://nmon.sourceforge.net/pmwiki.php
 * The Sysadmin's Toolbox: sar: http://www.linuxjournal.com/content/sysadmins-toolbox-sar
 * Perf examples: https://perf.wiki.kernel.org/index.php/Perf_examples
+
+Windows Performance 
+* How to launch a process with CPU affinity set: http://blogs.msdn.com/b/santhoshonline/archive/2011/11/24/how-to-launch-a-process-with-cpu-affinity-set.aspx
+* How can I convert a Windows Performance Monitor file from .blg to .csv?: http://community.microfocus.com/borland/test/silk_performer_-_application_performance_testing/w/knowledge_base/9944.how-can-i-convert-a-windows-performance-monitor-file-from-blg-to-csv.aspx
 
 The rocket-fast system for log processing
 * https://www.rsyslog.com/
