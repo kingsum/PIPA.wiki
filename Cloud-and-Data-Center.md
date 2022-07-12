@@ -1,3 +1,9 @@
+Large-scale cluster management at Google with Borg
+* http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43438.pdf
+
+Cost-Aware Cloud Metering with Scalable Service Management Infrastructure
+* https://pdfs.semanticscholar.org/05b2/86a6b683b877b2fbf9883c1c43050d953b7c.pdf
+
 Cloud Data Traces (big traces: Google, Azure, Alibaba, etc)
 * https://alexpucher.com/blog/2015/06/29/cloud-traces-and-production-workloads-for-your-research/
 Datacenter TCO:
