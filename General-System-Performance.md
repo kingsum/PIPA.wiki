@@ -37,3 +37,5 @@ Performance Monitoring and Profiling
 * https://elixir.bootlin.com/linux/v5.5-rc1/source/tools/perf/pmu-events
 * nmon:  http://nmon.sourceforge.net/pmwiki.php
 
+The rocket-fast system for log processing
+* https://www.rsyslog.com/
