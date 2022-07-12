@@ -9,7 +9,7 @@ Open Source Tools
 https://perfmon-events.intel.com/icelake_server.html
 
 Intel SKU emulator
-https://intel.sharepoint.com/:p:/r/sites/sku-emulator/_layouts/15/Doc.aspx?sourcedoc=%7BAEBBF038-ED85-43F9-AF14-5AAE2865473B%7D&file=Intel%20SKU%20Emulator.pptx&action=edit&mobileredirect=true&cid=9ff09ebc-1ca1-469d-a5af-437fd93abfde
+* 
 
 Intel® Software Development Emulator (Intel® SDE)
 * https://www.intel.com/content/www/us/en/developer/articles/tool/software-development-emulator.html
