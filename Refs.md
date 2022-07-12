@@ -1,3 +1,6 @@
+Quantitative System Performance
+* https://homes.cs.washington.edu/~lazowska/qsp/
+
 Amdahl's Law in the Multicore Era
 * http://research.cs.wisc.edu/multifacet/amdahl/
 
