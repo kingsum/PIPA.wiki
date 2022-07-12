@@ -39,3 +39,14 @@ Performance Monitoring and Profiling
 
 The rocket-fast system for log processing
 * https://www.rsyslog.com/
+
+
+Brendan Gregg's Thread State Analysis
+* http://www.brendangregg.com/tsamethod.html
+
+Brendan Gregg's CPU Analysis
+* http://www.brendangregg.com/offcpuanalysis.html
+
+Brendan Gregg's Linux Performance
+* http://www.brendangregg.com/linuxperf.html
+* https://github.com/iovisor/bcc/blob/master/docs/tutorial.md
