@@ -12,3 +12,10 @@ Google & Kubernetes
 * Multidimensional Pod autoscaling https://cloud.google.com/kubernetes-engine/docs/how-to/multidimensional-pod-autoscaling
 * Horizontal Pod Autoscaler https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/
 * Google Profiling with Tracy for CPU and GPU https://google.github.io/iree/developing-iree/profiling-with-tracy
+
+Alibaba Cloud
+• Auto-Scaling:  https://www.alibabacloud.com/help/doc-detail/25857.htm?spm=a2c63.p38356.b99.4.647d3aeev5Llkk
+• Metrics:  https://www.alibabacloud.com/help/doc-detail/43505.htm?spm=a2c63.p38356.b99.25.5a6a21fdjixzi3
+
+Amazon:  
+* https://aws.amazon.com/blogs/aws/coming-soon-graviton2-powered-general-purpose-compute-optimized-memory-optimized-ec2-instances/?sc_channel=sm&sc_campaign=launch_reInvent&sc_publisher=TWITTER&sc_country=Global&sc_outcome=awareness&trk=AWS_reInvent_2019_launch__TWITTER&sc_content=AWS_reInvent_2019_launch_&linkId=78151855
