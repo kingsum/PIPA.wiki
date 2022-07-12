@@ -36,6 +36,8 @@ Performance Monitoring and Profiling
 * Perf Hardware Events:  https://perf.wiki.kernel.org/index.php/Tutorial#Hardware_events_2
 * https://elixir.bootlin.com/linux/v5.5-rc1/source/tools/perf/pmu-events
 * nmon:  http://nmon.sourceforge.net/pmwiki.php
+* The Sysadmin's Toolbox: sar: http://www.linuxjournal.com/content/sysadmins-toolbox-sar
+* Perf examples: https://perf.wiki.kernel.org/index.php/Perf_examples
 
 The rocket-fast system for log processing
 * https://www.rsyslog.com/
