@@ -1,6 +1,6 @@
 Java
-- http://www.javaperformancetuning.com/news/
-- https://blogs.oracle.com/javamagazine
+* http://www.javaperformancetuning.com/news/
+* https://blogs.oracle.com/javamagazine
 * https://blogs.oracle.com/javamagazine/post/java-leyden-static-images
 * https://blogs.oracle.com/javamagazine/post/going-inside-javas-project-loom-and-virtual-threads
 * https://blogs.oracle.com/javamagazine/post/cloud-agnostic-serverless-java-with-the-fn-project-and-graalvm
