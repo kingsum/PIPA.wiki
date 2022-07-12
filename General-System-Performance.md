@@ -50,3 +50,6 @@ Brendan Gregg's CPU Analysis
 Brendan Gregg's Linux Performance
 * http://www.brendangregg.com/linuxperf.html
 * https://github.com/iovisor/bcc/blob/master/docs/tutorial.md
+* http://www.brendangregg.com/perf.html#CPUstatistics
+* http://www.brendangregg.com/perf.html
+* http://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html
