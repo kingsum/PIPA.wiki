@@ -20,8 +20,8 @@ Google & Kubernetes
 * Google Profiling with Tracy for CPU and GPU https://google.github.io/iree/developing-iree/profiling-with-tracy
 
 Alibaba Cloud
-• Auto-Scaling:  https://www.alibabacloud.com/help/doc-detail/25857.htm?spm=a2c63.p38356.b99.4.647d3aeev5Llkk
-• Metrics:  https://www.alibabacloud.com/help/doc-detail/43505.htm?spm=a2c63.p38356.b99.25.5a6a21fdjixzi3
+* Auto-Scaling:  https://www.alibabacloud.com/help/doc-detail/25857.htm?spm=a2c63.p38356.b99.4.647d3aeev5Llkk
+* Metrics:  https://www.alibabacloud.com/help/doc-detail/43505.htm?spm=a2c63.p38356.b99.25.5a6a21fdjixzi3
 * Fuxi: a Fault-Tolerant Resource Management and Job Scheduling System at Internet Scale:  http://www.vldb.org/pvldb/vol7/p1393-zhang.pdf
 * FuxiSort: http://sortbenchmark.org/FuxiSort2015.pdf
 
