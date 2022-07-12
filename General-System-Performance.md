@@ -53,3 +53,4 @@ Brendan Gregg's Linux Performance
 * http://www.brendangregg.com/perf.html#CPUstatistics
 * http://www.brendangregg.com/perf.html
 * http://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html
+* http://www.brendangregg.com/perf.html#CPUprofiling
