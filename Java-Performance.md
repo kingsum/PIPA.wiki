@@ -7,3 +7,10 @@ https://blogs.oracle.com/javamagazine/post/cloud-agnostic-serverless-java-with-t
 https://blogs.oracle.com/javamagazine/post/java-project-amber-lambda-loom-panama-valhalla
 
 https://blogs.oracle.com/javamagazine/post/java-jdk-18-evolution-valhalla-panama-loom-amber
+
+https://inside.java/
+
+https://www.javaperformancetuning.com/news/
+
+https://blogs.oracle.com/javamagazine/post/java-18-gems-jdks?source=:em:nw:mt::::RC_WWMK200429P00043C0058:NSL400235314&elq_mid=224390&sh=1618132008061424191204153314120227&cmid=WWMK200429P00043C0058
+
