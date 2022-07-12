@@ -1,12 +1,10 @@
+Misc
+* How to analyze your system with perf and Python https://opensource.com/article/18/7/fun-perf-and-python
+
 Open Source Tools
-
-https://github.com/asonje/PAT
-
-https://github.com/intel/PerfSpect 
-
-https://github.com/chewiebug/GCViewer
-
-
+* https://github.com/asonje/PAT
+* https://github.com/intel/PerfSpect 
+* https://github.com/chewiebug/GCViewer
 
 https://perfmon-events.intel.com/icelake_server.html
 
