@@ -46,7 +46,9 @@ RUNNING AVERAGE POWER LIMIT – RAPL
 Tsar: https://github.com/alibaba/tsar
 
 PCM
-* PCM: https://github.com/opcm/pcm/issues
+* https://github.com/opcm/pcm
+* Intel PCM is discounted. Moved to PCM (see the above github page)
+* https://www.intel.com/content/www/us/en/developer/articles/technical/performance-counter-monitor.html#abstracting
 * Oprofile:  https://oprofile.sourceforge.io/performance/
 * Perf Hardware Events:  https://perf.wiki.kernel.org/index.php/Tutorial#Hardware_events_2
 * https://elixir.bootlin.com/linux/v5.5-rc1/source/tools/perf/pmu-events
