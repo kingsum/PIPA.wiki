@@ -4,6 +4,9 @@ This is just a work-in-progress. I hope to organize this wiki on GitHub in the s
 
 I keep my notes of doing system performance analysis here. No proprietary stuff. Everything here is open.
 
+
+# Notable Quotes
+
 “All models are wrong, but some are useful”. 
                                                                - George E. P. Box
 
