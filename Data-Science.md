@@ -2,18 +2,19 @@
 Goodhart's law states that once a measure is turned into a target, it ceases to be a good measure
 
 George Box
-https://williamghunter.net/george-box-articles/william-hunter-an-innovator-and-catalyst-for-quality-improvement
-https://management.curiouscatblog.net/2013/03/28/george-box/
-https://williamghunter.net/george-box-articles/how-to-get-lucky
+* https://williamghunter.net/george-box-articles/william-hunter-an-innovator-and-catalyst-for-quality-improvement
+* https://management.curiouscatblog.net/2013/03/28/george-box/
+* https://williamghunter.net/george-box-articles/how-to-get-lucky
 
 Bayes’ Theorem (Stanford Encyclopedia of Philosophy)
 
 Machine Learning
-http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning
-http://abeautifulwww.com/2009/10/11/guide-to-getting-started-in-machine-learning/
+* http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning
+* http://abeautifulwww.com/2009/10/11/guide-to-getting-started-in-machine-learning/
+
 Machine Learning in R
-https://cran.r-project.org/web/views/MachineLearning.html
-http://cs229.stanford.edu/syllabus.html
+* https://cran.r-project.org/web/views/MachineLearning.html
+* http://cs229.stanford.edu/syllabus.html
 
 Libsvm
 * https://www.csie.ntu.edu.tw/~cjlin/libsvm/#download
