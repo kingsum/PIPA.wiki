@@ -9,7 +9,7 @@ I keep my notes of doing system performance analysis here. No proprietary stuff.
 # Qualifications to be a performance engineer
 1. Be passionate about our work. We need to integrate knowledge in different areas and adhere to reproducible analysis to draw meaningful conclusions
 1. Be honest about our results. Tell good results if they are good. Tell bad results if they are bad. No manipulating data or analysis or misleading others.
-1. 1. Be curious to learn new skills, e.g., software and hardware technologies, reproducible analysis and sound communications.
+1. Be curious to learn new skills, e.g., software and hardware technologies, reproducible analysis and sound communications.
 
 
 
