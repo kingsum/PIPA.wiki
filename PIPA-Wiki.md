@@ -4,7 +4,7 @@ This is just the beginning of a holistic view of system performance
 
 This is just a work-in-progress. I hope to organize this wiki on GitHub in the summer. Hope it would be usable by August 31st.
 
-I keep my notes of doing system performance analysis here. No proprietary stuff. Everything here is open.
+I welcome suggestions to improve the layout and content here. Just let me know what we can do better. Thanks!
 
 
 # Qualifications for a performance engineer
