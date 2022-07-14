@@ -10,6 +10,9 @@ Intel Perfmon Counters
 * https://perfmon.intel.com/
 * https://perfmon-events.intel.com/icelake_server.html
 
+Intel System Health Inspector
+*
+
 Intel SKU emulator
 * 
 
@@ -33,7 +36,10 @@ RUNNING AVERAGE POWER LIMIT – RAPL
 * https://01.org/blogs/2014/running-average-power-limit-%E2%80%93-rapl
 * https://manpages.ubuntu.com/manpages/bionic/man1/rapl-set.1.html
 
-Linux Performance Monitoring and Profiling
+# Linux Performance Monitoring and Profiling
+
+PCM
+* PCM: https://github.com/opcm/pcm/issues
 * Oprofile:  https://oprofile.sourceforge.io/performance/
 * Perf Hardware Events:  https://perf.wiki.kernel.org/index.php/Tutorial#Hardware_events_2
 * https://elixir.bootlin.com/linux/v5.5-rc1/source/tools/perf/pmu-events
@@ -41,16 +47,21 @@ Linux Performance Monitoring and Profiling
 * The Sysadmin's Toolbox: sar: http://www.linuxjournal.com/content/sysadmins-toolbox-sar
 * Perf examples: https://perf.wiki.kernel.org/index.php/Perf_examples
 
-Windows Performance 
+Linux Perf
+* https://easyperf.net/notes/
+* https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology
+* https://dyninst.github.io/scalable_tools_workshop/petascale2019/assets/slides/CSCADS%202019%20perf_events%20status%20update.pdf
+
+# Windows Performance 
 * How to launch a process with CPU affinity set: http://blogs.msdn.com/b/santhoshonline/archive/2011/11/24/how-to-launch-a-process-with-cpu-affinity-set.aspx
 * How can I convert a Windows Performance Monitor file from .blg to .csv?: http://community.microfocus.com/borland/test/silk_performer_-_application_performance_testing/w/knowledge_base/9944.how-can-i-convert-a-windows-performance-monitor-file-from-blg-to-csv.aspx
 * Windows Performance Analyzer: https://www.microsoft.com/en-us/p/windows-performance-analyzer/9n0w1b2bxgnz?activetab=pivot:overviewtab
 
-The rocket-fast system for log processing
-* https://www.rsyslog.com/
+# Log processing
+* The rocket-fast system for log processing: https://www.rsyslog.com/
 
 
-Brendan Gregg's Thread State Analysis
+# Brendan Gregg's Thread State Analysis
 * http://www.brendangregg.com/tsamethod.html
 
 Brendan Gregg's CPU Analysis
@@ -63,3 +74,4 @@ Brendan Gregg's Linux Performance
 * http://www.brendangregg.com/perf.html
 * http://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html
 * http://www.brendangregg.com/perf.html#CPUprofiling
+* FlameGraph: https://github.com/BrendanGregg/FlameGraph
