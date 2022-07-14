@@ -35,6 +35,12 @@ SMT/HT:
 * Instruction Cache Misses: https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/tuning-recipes/instruction-cache-misses.html
 * False Sharing: https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/tuning-recipes/false-sharing.html
 
+TMAM:
+* How TMA* Addresses Challenges in Modern Servers and Enhancements Coming in IceLake: https://dyninst.github.io/scalable_tools_workshop/petascale2018/assets/slides/TMA%20addressing%20challenges%20in%20Icelake%20-%20Ahmad%20Yasin.pdf
+* Top-Down performance analysis methodology (Denis Bakhvalov): https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology
+* https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/methodologies/top-down-microarchitecture-analysis-method.html
+* Yasin's Publications: https://sites.google.com/site/analysismethods/yasin-pubs
+
 # Marvell
 * https://www.marvell.com/documents/hrur6mybdvk5uki1w0z7/
 
