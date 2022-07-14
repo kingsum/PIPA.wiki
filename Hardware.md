@@ -1,4 +1,4 @@
-uArch:
+# uArch:
 * The microarchitecture of Intel, AMD, and VIA CPUs: https://www.agner.org/optimize/microarchitecture.pdf
 * Consistency model: https://en.wikipedia.org/wiki/Consistency_model#Sequential_consistency
 
