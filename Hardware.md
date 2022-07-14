@@ -1,3 +1,6 @@
+AMD:
+* https://developer.amd.com/amd-uprof/
+
 Arm
 * Arm Streamline:  https://static.docs.arm.com/100769/0700/streamline_user_guide_100769_0700_00_en.pdf?_ga=2.249218055.1443556602.1574037846-504770105.1572504389
 * Neoverse N1:  https://en.wikichip.org/wiki/arm_holdings/microarchitectures/neoverse_n1#Memory_Hierarchy
