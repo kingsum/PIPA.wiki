@@ -34,3 +34,16 @@ Alibaba Cloud
 
 Amazon:  
 * https://aws.amazon.com/blogs/aws/coming-soon-graviton2-powered-general-purpose-compute-optimized-memory-optimized-ec2-instances/?sc_channel=sm&sc_campaign=launch_reInvent&sc_publisher=TWITTER&sc_country=Global&sc_outcome=awareness&trk=AWS_reInvent_2019_launch__TWITTER&sc_content=AWS_reInvent_2019_launch_&linkId=78151855
+
+Misc.
+Containers
+* Restrict a Container's Access to Resources with AppArmor: https://kubernetes.io/docs/tutorials/clusters/apparmor/
+* Assign CPU Resources to Containers and Pods: https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/
+* Kubernetes best practices: Resource requests and limits: https://cloud.google.com/blog/products/containers-kubernetes/kubernetes-best-practices-resource-requests-and-limits
+* Resource Management for Pods and Containers: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
+* metrics-server: https://github.com/kubernetes/community/blob/master/contributors/design-proposals/instrumentation/metrics-server.md
+* Kubernetes Documentation: Tutorials: https://kubernetes.io/docs/tutorials/
+* Interactive Tutorial - Scaling Your App: https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-interactive/
+* QUERYING PROMETHEUS: https://prometheus.io/docs/prometheus/latest/querying/basics/
+* METRIC AND LABEL NAMING: https://prometheus.io/docs/practices/naming/
+* Kubernetes Playground: https://www.katacoda.com/courses/kubernetes/playground
