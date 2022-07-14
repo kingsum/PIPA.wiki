@@ -6,7 +6,7 @@ This is just a work-in-progress. I hope to organize this wiki on GitHub in the s
 
 I keep my notes of doing system performance analysis here. No proprietary stuff. Everything here is open.
 
-# Qualifications to be a performance engineer
+# Qualifications for a performance engineer
 1. Be passionate about our work. We need to integrate knowledge in different areas and adhere to reproducible analysis to draw meaningful conclusions
 1. Be honest about our results. Tell good results if they are good. Tell bad results if they are bad. No manipulating data or analysis or misleading others.
 1. Be curious to learn new skills, e.g., software and hardware technologies, reproducible analysis and sound communications.
