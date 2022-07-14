@@ -49,3 +49,4 @@ https://keras.io/
 * https://rpubs.com/bradleyboehmke/data_wrangling
 * Data Wrangling with R: https://dl.dropboxusercontent.com/u/5896466/wrangling-webinar.pdf
 * initial steps toward reproducible research: http://kbroman.org/steps2rr
+* Java Garbage Collection Log Analysis with R: http://jyliao.blogspot.com/2013/02/java-garbage-collection-log-analysis.html
