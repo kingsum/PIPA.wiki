@@ -1,3 +1,7 @@
+uArch:
+* The microarchitecture of Intel, AMD, and VIA CPUs: https://www.agner.org/optimize/microarchitecture.pdf
+* Consistency model: https://en.wikipedia.org/wiki/Consistency_model#Sequential_consistency
+
 # AMD:
 * https://developer.amd.com/amd-uprof/
 
@@ -40,6 +44,10 @@ TMAM:
 * Top-Down performance analysis methodology (Denis Bakhvalov): https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology
 * https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/methodologies/top-down-microarchitecture-analysis-method.html
 * Yasin's Publications: https://sites.google.com/site/analysismethods/yasin-pubs
+
+Intel news:
+* https://www.anandtech.com/show/16959/intel-innovation-alder-lake-november-4th/2
+* https://www.datacenterdynamics.com/en/news/intel-pitches-infrastructure-processing-unit-as-new-data-center-dpu/
 
 # Marvell
 * https://www.marvell.com/documents/hrur6mybdvk5uki1w0z7/
