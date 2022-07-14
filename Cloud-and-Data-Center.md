@@ -4,6 +4,12 @@ Large-scale cluster management at Google with Borg
 Cost-Aware Cloud Metering with Scalable Service Management Infrastructure
 * https://pdfs.semanticscholar.org/05b2/86a6b683b877b2fbf9883c1c43050d953b7c.pdf
 
+Sivadon Chaisiri, BSLee and Dusit Niyato 2012 IEEE Trans on Services Computing
+* Optimization of Resource Provisioning Cost in Cloud Computing
+
+Fan Liang, Chen Feng, Xiaoyi Lu and Zhiwei Xu IEEE Internaitonal Conference on Networking, Architecgture and Storage 2014
+* Performance Characterization of Hadoop and DataMPI Based on Amdahl's Second Law
+
 Cloud Data Traces (big traces: Google, Azure, Alibaba, etc)
 * https://alexpucher.com/blog/2015/06/29/cloud-traces-and-production-workloads-for-your-research/
 Datacenter TCO:
