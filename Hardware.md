@@ -2,6 +2,7 @@ AMD:
 * https://developer.amd.com/amd-uprof/
 
 Arm
+* Introduction to Statistical Profiling Support in Streamline: https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/introduction-to-statistical-profiling-support-in-streamline
 * Arm Streamline:  https://static.docs.arm.com/100769/0700/streamline_user_guide_100769_0700_00_en.pdf?_ga=2.249218055.1443556602.1574037846-504770105.1572504389
 * Neoverse N1:  https://en.wikichip.org/wiki/arm_holdings/microarchitectures/neoverse_n1#Memory_Hierarchy
 Cortex etc:
@@ -12,6 +13,16 @@ Arm Developers:
 * https://developer.arm.com/docs/100095/0003/performance-monitor-unit/events
 * https://developer.arm.com/docs/100095/0003/performance-monitor-unit
 * https://s3.amazonaws.com/connect.linaro.org/yvr18/presentations/yvr18-416.pdf
+Activity Monitors Unit (AMU) extension in AArch64 Linux
+https://www.kernel.org/doc/html/latest/arm64/amu.html
+
+* ARM's LSE (for atomics) and MySQL: https://mysqlonarm.github.io/ARM-LSE-and-MySQL/
+* Arm Neoverse N1 – Performance Analysis Methodology - Tools, Software and IDEs blog - Arm Community blogs - Arm Community
+* Graviton2 vs Intel vs AMD: https://www.anandtech.com/show/15578/cloud-clash-amazon-graviton2-arm-against-intel-and-amd
+* https://www.anandtech.com/show/16073/arm-announces-neoverse-v1-n2
+* Neoverse N2 – Arm®:  DDI0598_MPAM_supp_armv8a.pdf
+* https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/arm-neoverse-n1-performance-analysis-methodology
+* https://github.com/ARM-software/data/blob/master/pmu/neoverse-n2.json
 
 HiSilicon
 * HiSi PMU:  https://www.kernel.org/doc/html/latest/admin-guide/perf/hisi-pmu.html
