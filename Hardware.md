@@ -1,7 +1,7 @@
-AMD:
+# AMD:
 * https://developer.amd.com/amd-uprof/
 
-Arm
+# Arm
 * Introduction to Statistical Profiling Support in Streamline: https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/introduction-to-statistical-profiling-support-in-streamline
 * Arm Streamline:  https://static.docs.arm.com/100769/0700/streamline_user_guide_100769_0700_00_en.pdf?_ga=2.249218055.1443556602.1574037846-504770105.1572504389
 * Neoverse N1:  https://en.wikichip.org/wiki/arm_holdings/microarchitectures/neoverse_n1#Memory_Hierarchy
@@ -24,13 +24,18 @@ https://www.kernel.org/doc/html/latest/arm64/amu.html
 * https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/arm-neoverse-n1-performance-analysis-methodology
 * https://github.com/ARM-software/data/blob/master/pmu/neoverse-n2.json
 
-HiSilicon
+# HiSilicon
 * HiSi PMU:  https://www.kernel.org/doc/html/latest/admin-guide/perf/hisi-pmu.html
 
-Marvell
-* https://www.marvell.com/documents/hrur6mybdvk5uki1w0z7/
 
-Misc.
+# Intel:
+SMT/HT: 
+* Using hardware performance counters to determine how often both logical processors are active on an Intel CPU: https://sites.utexas.edu/jdm4372/2018/09/
+* Understanding CPU on AIX Power SMT Systems: https://ardentperf.com/2016/07/01/understanding-cpu-on-aix-power-smt-systems/
 * Instruction Cache Misses: https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/tuning-recipes/instruction-cache-misses.html
 * False Sharing: https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/tuning-recipes/false-sharing.html
+
+# Marvell
+* https://www.marvell.com/documents/hrur6mybdvk5uki1w0z7/
+
 
