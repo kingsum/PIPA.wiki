@@ -43,6 +43,7 @@ RUNNING AVERAGE POWER LIMIT – RAPL
 * https://manpages.ubuntu.com/manpages/bionic/man1/rapl-set.1.html
 
 # Linux Performance Monitoring and Profiling
+Tsar: https://github.com/alibaba/tsar
 
 PCM
 * PCM: https://github.com/opcm/pcm/issues
