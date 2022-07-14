@@ -44,6 +44,7 @@ Linux Performance Monitoring and Profiling
 Windows Performance 
 * How to launch a process with CPU affinity set: http://blogs.msdn.com/b/santhoshonline/archive/2011/11/24/how-to-launch-a-process-with-cpu-affinity-set.aspx
 * How can I convert a Windows Performance Monitor file from .blg to .csv?: http://community.microfocus.com/borland/test/silk_performer_-_application_performance_testing/w/knowledge_base/9944.how-can-i-convert-a-windows-performance-monitor-file-from-blg-to-csv.aspx
+* Windows Performance Analyzer: https://www.microsoft.com/en-us/p/windows-performance-analyzer/9n0w1b2bxgnz?activetab=pivot:overviewtab
 
 The rocket-fast system for log processing
 * https://www.rsyslog.com/
