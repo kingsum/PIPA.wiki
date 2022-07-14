@@ -15,3 +15,7 @@ HiSilicon
 
 Marvell
 * https://www.marvell.com/documents/hrur6mybdvk5uki1w0z7/
+
+Misc.
+* False Sharing: https://www.intel.com/content/www/us/en/develop/documentation/vtune-cookbook/top/tuning-recipes/false-sharing.html
+
