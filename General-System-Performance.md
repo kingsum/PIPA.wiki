@@ -11,7 +11,9 @@ Intel Perfmon Counters
 * https://perfmon-events.intel.com/icelake_server.html
 
 Intel System Health Inspector
-*
+* (is this publicly available?)
+* Intel Memory Latency Checker https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html
+
 
 Intel SKU emulator
 * 
@@ -60,6 +62,17 @@ Linux Perf
 * https://easyperf.net/notes/
 * https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology
 * https://dyninst.github.io/scalable_tools_workshop/petascale2019/assets/slides/CSCADS%202019%20perf_events%20status%20update.pdf
+
+I-Nex: System and Hardware information tool
+* https://github.com/i-nex/I-Nex
+
+Install GTK3 Version of CPU-G (CPU-Z for Linux) in Ubuntu 16.04
+* https://ubuntuhandbook.org/index.php/2016/03/gtk3-version-of-cpu-g-cpu-z-for-linux/
+
+CFS Bandwidth Control
+* https://www.kernel.org/doc/html/latest/scheduler/sched-bwc.html
+* https://lwn.net/Articles/844976/
+* https://www.andrew.cmu.edu/course/14-712-s20/applications/ln/14712-l6.pdf
 
 # Windows Performance 
 * How to launch a process with CPU affinity set: http://blogs.msdn.com/b/santhoshonline/archive/2011/11/24/how-to-launch-a-process-with-cpu-affinity-set.aspx
