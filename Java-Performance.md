@@ -14,7 +14,7 @@
 
 * Eliminating Large JVM GC Pauses Caused by Background IO Traffic: https://engineering.linkedin.com/blog/2016/02/eliminating-large-jvm-gc-pauses-caused-by-background-io-traffic
 
-## Old articles:
+# Old articles:
 * Understanding G1 GC Logs: https://blogs.oracle.com/poonam/entry/understanding_g1_gc_logs
 * Parsing Flight Recordings – an Example: http://hirt.se/blog/?p=459
 * Splitting Flight Recorder Files: http://hirt.se/blog/?p=663
