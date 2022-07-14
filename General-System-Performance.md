@@ -16,8 +16,14 @@ Intel System Health Inspector
 Intel SKU emulator
 * 
 
-Intel® Software Development Emulator (Intel® SDE)
+## Tools
+Distributed Latency Profiling through Critical Path Tracing
+https://dl.acm.org/doi/pdf/10.1145/3526967
+
+## Intel® Software Development Emulator (Intel® SDE)
 * https://www.intel.com/content/www/us/en/developer/articles/tool/software-development-emulator.html
+
+## Intel technologies
 * https://github.com/intel/perfmon-metrics/blob/main/scripts/perf_format_converter.py
 * https://github.com/intel/event-converter-for-linux-perf 
 * https://github.com/intel/intel-cmt-cat
