@@ -47,3 +47,9 @@ Containers
 * QUERYING PROMETHEUS: https://prometheus.io/docs/prometheus/latest/querying/basics/
 * METRIC AND LABEL NAMING: https://prometheus.io/docs/practices/naming/
 * Kubernetes Playground: https://www.katacoda.com/courses/kubernetes/playground
+
+TCO
+Web Tool 
+* https://roianalyst.alinean.com/intel/AutoLogin.do?d=923653520603931405
+* https://www.missioncriticalmagazine.com/ext/resources/MC/Home/Files/PDFs/(TUI3011B)SimpleModelDetermingTrueTCO.pdf
+* http://www.apc.com/salestools/CMRP-5T9PQG/CMRP-5T9PQG_R4_EN.pdf
