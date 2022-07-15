@@ -56,3 +56,12 @@ Jupyter
 * nbstripout: strip output from Jupyter and IPython notebooks
 * GitHub - kynan/nbstripout: strip output from Jupyter and IPython notebooks
 * matplotlib.pyplot.arrow — Matplotlib 3.5.1 documentation
+
+* Good Jupyter scripts here https://www.science.smith.edu/~jcrouser/SDS293/
+* https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#programming-and-computer-science
+* Natural units in Python http://kdavies4.github.io/natu/
+* Operate and manipulate physical quantities in Python http://pint.readthedocs.org/
+* SymPy: https://docs.sympy.org/latest/tutorial/preliminaries.html#exercises
+* Dashboards:
+* https://dash.plot.ly/
+* http://bokeh.pydata.org/en/latest/docs/user_guide/server.html#userguide-server
