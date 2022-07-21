@@ -3,3 +3,6 @@
 
 Causal Learn from CMU
 * https://github.com/cmu-phil/causal-learn
+
+Articles
+* https://towardsdatascience.com/beyond-predictive-models-the-causal-story-behind-hotel-booking-cancellations-d29e8558cbaf
