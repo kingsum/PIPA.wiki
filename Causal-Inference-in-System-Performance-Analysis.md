@@ -6,3 +6,4 @@ Causal Learn from CMU
 
 Articles
 * https://towardsdatascience.com/beyond-predictive-models-the-causal-story-behind-hotel-booking-cancellations-d29e8558cbaf
+[KDD’18 Tutorial given by Dr. Amit Sharma](https://causalinference.gitlab.io/kdd-tutorial/)
