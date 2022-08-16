@@ -20,3 +20,5 @@
 * Splitting Flight Recorder Files: http://hirt.se/blog/?p=663
 * JMC Tutorial: http://hirt.se/blog/?p=611
 
+Kingsum Chow, QCon San Francisco 2018
+https://www.infoq.com/presentations/java-sigma-clusters/
