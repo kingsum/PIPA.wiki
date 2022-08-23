@@ -1,5 +1,6 @@
 * DoWhy | An end-to-end library for causal inference: https://github.com/py-why/dowhy
 * https://causalinference.gitlab.io/causal-reasoning-book-chapter1/
+* https://arxiv.org/pdf/2011.04216.pdf
 
 Causal Learn from CMU
 * https://github.com/cmu-phil/causal-learn
