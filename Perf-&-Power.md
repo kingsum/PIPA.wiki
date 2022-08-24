@@ -32,6 +32,9 @@ This page describes how to count and trace performance events in the KVM kernel 
 How to analyze your system with perf and Python
 * https://opensource.com/article/18/7/fun-perf-and-python
 
+cpupower
+* https://www.systutorials.com/docs/linux/man/1-cpupower/
+
 IBM AIX Processor statistics
 * https://www.ibm.com/docs/en/aix/7.2?topic=tool-processor-statistics
 
