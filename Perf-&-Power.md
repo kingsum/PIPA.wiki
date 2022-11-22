@@ -1,3 +1,5 @@
+https://netflixtechblog.com/seeing-through-hardware-counters-a-journey-to-threefold-performance-increase-2721924a2822
+
 Linux kernel profiling with perf
 * https://perf.wiki.kernel.org/index.php/Tutorial
 
