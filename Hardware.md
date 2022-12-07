@@ -1,4 +1,5 @@
 # uArch:
+* https://dl.acm.org/doi/10.1145/3538645
 * The microarchitecture of Intel, AMD, and VIA CPUs: https://www.agner.org/optimize/microarchitecture.pdf
 * Consistency model: https://en.wikipedia.org/wiki/Consistency_model#Sequential_consistency
 
@@ -33,6 +34,8 @@ https://www.kernel.org/doc/html/latest/arm64/amu.html
 
 
 # Intel:
+* https://perfmon-events.intel.com/icelake_server.html
+
 SMT/HT: 
 * Using hardware performance counters to determine how often both logical processors are active on an Intel CPU: https://sites.utexas.edu/jdm4372/2018/09/
 * Understanding CPU on AIX Power SMT Systems: https://ardentperf.com/2016/07/01/understanding-cpu-on-aix-power-smt-systems/
