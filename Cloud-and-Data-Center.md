@@ -1,3 +1,11 @@
+Articles need to be sorted later (2022.12.07)
+* https://netflixtechblog.com/seeing-through-hardware-counters-a-journey-to-threefold-performance-increase-2721924a2822
+* https://dl.acm.org/doi/pdf/10.14778/3538598.3538616
+* https://audreyccheng.com/blog/taobench/
+* https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/CHANGES.md
+* Meta Facebook Ax https://research.facebook.com/blog/2018/09/efficient-tuning-of-online-systems-using-bayesian-optimization/
+* https://github.com/Granulate/gprofiler/commit/8821d200ddb9570959a10a36ad796b8253b7b570
+
 Large-scale cluster management at Google with Borg
 * http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43438.pdf
 
