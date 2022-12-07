@@ -1,4 +1,5 @@
 # Java Performance
+* https://blogs.oracle.com/javamagazine/post/the-best-hotspot-jvm-options-and-switches-for-java-11-through-java-17
 * http://www.javaperformancetuning.com/news/
 * https://blogs.oracle.com/javamagazine
 * https://blogs.oracle.com/javamagazine/post/java-leyden-static-images
