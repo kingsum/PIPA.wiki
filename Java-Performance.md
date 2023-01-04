@@ -12,6 +12,9 @@
 * https://blogs.oracle.com/javamagazine/post/java-18-gems-jdks?source=:em:nw:mt::::RC_WWMK200429P00043C0058:NSL400235314&elq_mid=224390&sh=1618132008061424191204153314120227&cmid=WWMK200429P00043C0058
 * JMC Tutorial: http://hirt.se/blog/?p=611
 
+* An interesting Java performance paper. This earns the best paper award at OOPSLA!
+http://home.cse.ust.hk/~charlesz/papers/oopsla22_chengpeng.pdf
+HKUST + Ant Group
 
 * Eliminating Large JVM GC Pauses Caused by Background IO Traffic: https://engineering.linkedin.com/blog/2016/02/eliminating-large-jvm-gc-pauses-caused-by-background-io-traffic
 
