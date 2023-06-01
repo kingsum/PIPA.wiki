@@ -1,3 +1,5 @@
+I stopped writing this page as I found out ChatGPT can provide very good answers. So perhaps this should be a page about what questions to ask ChatGPT?
+
 # Podcast
 * ZGC
 https://inside.java/2023/03/05/stackwalker-01/?elq_mid=242219&sh=1618132086142419124153224111&cmid=DEVT230405P00022
