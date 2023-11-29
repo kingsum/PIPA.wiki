@@ -2,13 +2,6 @@ Welcome to the PIPA wiki!
 
 Hope to have it ready by 2024.03.31. Your suggestions will help make this site useful for the general public. Please send them to me.
 
-
-Welcome to the PIPA wiki!
-
-This is just the beginning of a holistic view of system performance
-
-This is just a work-in-progress. I hope to organize this wiki on GitHub in the summer. Hope it would be usable by August 31st.
-
 I welcome suggestions to improve the layout and content here. Just let me know what we can do better. Thanks!
 
 
